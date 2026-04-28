@@ -6,6 +6,11 @@ const withNextIntl = createNextIntlPlugin();
 const nextConfig = {
   /* config options here */
   allowedDevOrigins: ['10.222.31.1'],
+  // Enable premium Next.js 16 features
+  cacheComponents: true,
+  experimental: {
+    instantNavigationDevToolsToggle: true,
+  },
 };
 
 export default withNextIntl(nextConfig);
